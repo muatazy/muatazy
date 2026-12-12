@@ -13,10 +13,12 @@
 
 ## نماذج بمساعدة الذكاء الاصطناعي تنتظر مراجعتي الشخصية
 
-- [أساسيات الروبوتات بلغة سي بلس بلس](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/cpp) · اختبار تحويل الإحداثيات وحساب الحركة وتقييد خرج المتحكّم.
-- [محاكي القيادة التفاضلية](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/drive) · مقارنة الحركة المستقيمة والمنحنية والدوران في المكان بالحل الرياضي.
-- [مختبر التحكم](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/pid) · تغيير معاملات المتحكّم ومقارنة خطأ التتبع بتجاوز القيمة المطلوبة في المحاكاة.
-- [مختبر الحساسات](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/sensors) · قياس أثر التنعيم على الضوضاء وتأخر الإشارة باستخدام بايثون.
+- [الرؤية الحاسوبية](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/vision) · مقارنة الانحدار اللوجستي بقاعدتين للسطوع. أخطأ النموذج في تصنيف ٨٩ قطعة مثقوبة من بين ٤٠٠ صورة اختبار صعبة.
+- [ذراع بمفصلين](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/arm) · تجربة وضعيتين للمرفق والتحقق من ٣٧٢١ هدفًا لكل فرع من الحل العكسي.
+- [أساسيات الروبوتات بلغة سي بلس بلس](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/cpp) · اختبار تحويل الإحداثيات وحساب الحركة وتقييد خرج المتحكّم.
+- [محاكي القيادة التفاضلية](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/drive) · مقارنة الحركة المستقيمة والمنحنية والدوران في المكان بالحل الرياضي.
+- [مختبر التحكم](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/pid) · تغيير معاملات المتحكّم ومقارنة خطأ التتبع بتجاوز القيمة المطلوبة في المحاكاة.
+- [مختبر الحساسات](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/sensors) · قياس أثر التنعيم على الضوضاء وتأخر الإشارة باستخدام بايثون.
 
 تستخدم هذه التمارين مدخلات محاكية. لم تُختبر على عتاد حقيقي، وما زلت بحاجة إلى التحقق منها بنفسي.
 

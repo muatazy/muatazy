@@ -17,10 +17,12 @@ I study at [Harbin Institute of Technology, Shenzhen](https://en.hitsz.edu.cn/).
 
 ![C++ kinematics and Python signal processing](focus.svg)
 
-- [C++ robotics fundamentals](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/cpp) · Check a frame transform, integrate wheel speeds and limit PID output.
-- [Differential drive](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/drive) · Compare straight, curved and in-place motion with the exact planar solution.
-- [PID lab](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/pid) · Adjust gains and compare tracking error with overshoot on a simulated plant.
-- [Sensor data lab](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/sensors) · Measure the trade-off between noise reduction and lag in Python.
+- [Machine vision](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/vision) · Compare logistic regression with two brightness rules. In a 400-image stress test, the model flagged 89 through-holes as solid.
+- [Two-link robot arm](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/arm) · Explore the two elbow configurations. A grid test checks 3,721 targets for each branch.
+- [C++ robotics fundamentals](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/cpp) · Check a frame transform, integrate wheel speeds and limit PID output.
+- [Differential drive](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/drive) · Compare straight, curved and in-place motion with the exact planar solution.
+- [PID lab](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/pid) · Adjust gains and compare tracking error with overshoot on a simulated plant.
+- [Sensor data lab](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/sensors) · Measure the trade-off between noise reduction and lag in Python.
 
 These are software exercises with simulated inputs. I have yet to reproduce the results independently or test hardware.
 
@@ -30,7 +32,7 @@ These are software exercises with simulated inputs. I have yet to reproduce the 
 2. **Next · Mobile robotics.** Predict a turning radius, simulate the path and explain the error. Compare feedback gains on the same model.
 3. **Research interests.** Explore how camera measurements and embedded control can support autonomous navigation.
 
-I organize student events and have worked with Chinese individuals and companies on coordination across languages. I speak Arabic and English and am learning Chinese.
+I have helped organize student events and worked with Chinese individuals and companies on coordination across languages. I speak Arabic and English and am learning Chinese.
 
 ## Contact
 
