@@ -13,12 +13,12 @@
 
 ## AI 辅助原型 · 待我本人复核
 
-- [机器视觉](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/vision) · 比较逻辑回归和两条亮度规则。在 400 张压力测试图像中，模型把 89 个有通孔的零件误判为实心件。
-- [二连杆机械臂](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/arm) · 探索两种肘关节姿态，在 3,721 个目标点上分别检验两种逆解。
-- [C++ 机器人基础](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/cpp) · 验证坐标变换、车轮速度积分和 PID 输出限幅。
-- [差速驱动模拟器](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/drive) · 将直行、转弯与原地旋转的轨迹和平面运动解析解对比。
-- [PID 控制实验](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/pid) · 在仿真模型中调整增益，比较跟踪误差与超调量。
-- [传感器数据实验](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/76bb38d3f18d24ab294f6f8cad88b128cb609aa7/sensors) · 用 Python 量化降噪与延迟之间的取舍。
+- [机器视觉](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/58861503e99fb0e20a14660cbefd8f34766c38d8/vision) · 比较逻辑回归和两条亮度规则。在 400 张压力测试图像中，模型把 89 个有通孔的零件误判为实心件。
+- [二连杆机械臂](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/58861503e99fb0e20a14660cbefd8f34766c38d8/arm) · 探索两种肘关节姿态，在 3,721 个目标点上分别检验两种逆解。
+- [C++ 机器人基础](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/58861503e99fb0e20a14660cbefd8f34766c38d8/cpp) · 验证坐标变换、车轮速度积分和 PID 输出限幅。
+- [差速驱动模拟器](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/58861503e99fb0e20a14660cbefd8f34766c38d8/drive) · 将直行、转弯与原地旋转的轨迹和平面运动解析解对比。
+- [PID 控制实验](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/58861503e99fb0e20a14660cbefd8f34766c38d8/pid) · 在仿真模型中调整增益，比较跟踪误差与超调量。
+- [传感器数据实验](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/58861503e99fb0e20a14660cbefd8f34766c38d8/sensors) · 用 Python 量化降噪与延迟之间的取舍。
 
 以上练习使用模拟输入，尚未进行硬件测试，也有待我独立验证。
 
