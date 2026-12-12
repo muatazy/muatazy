@@ -1,25 +1,37 @@
 # Muataz Yahya
 
-**Second-year Robotics & Artificial Intelligence Engineering student at [Harbin Institute of Technology, Shenzhen (HITSZ)](https://en.hitsz.edu.cn/).**
+**Robotics & Artificial Intelligence Engineering · Year 2 · HITSZ**
 
-I am building my foundations in programming and exploring robotics, autonomous systems, computer vision, and intelligent systems. I use this profile to document what I learn and share work as it develops.
+[Portfolio](https://muatazy.github.io/) · [Engineering notebook](https://github.com/muatazy/hitsz-robotics-ai-labs) · [简体中文](README.zh.md) · [العربية](README.ar.md)
 
-## Learning and interests
+I study at [Harbin Institute of Technology, Shenzhen](https://en.hitsz.edu.cn/). I’m studying how a mobile robot estimates its position from wheel speeds. I want to understand when a sensor reading should change that estimate.
 
-- Programming foundations in C++ and Python
-- Robotics and autonomous systems
-- Computer vision and intelligent systems
-- Documenting coursework and practical experiments
+## Selected work
 
-## Repositories
+| Work | What to look for | Status |
+| --- | --- | --- |
+| [Portfolio source](https://github.com/muatazy/muatazy.github.io) | How I present my studies on GitHub Pages | Live site |
+| [Robotics & AI learning notebook](https://github.com/muatazy/hitsz-robotics-ai-labs) | Scope and documentation for reproducible exercises | Public index |
 
-- [HITSZ Robotics & AI Labs](https://github.com/muatazy/hitsz-robotics-ai-labs) — coursework and learning repository.
-- [Personal portfolio](https://muatazy.github.io) — my portfolio website.
+## AI-assisted prototypes · awaiting my review
 
-I will add project links here when the work is available to view and its status is clear. Planned or private projects are not presented as completed public work.
+![C++ kinematics and Python signal processing](focus.svg)
 
-## Connect
+- [C++ robotics fundamentals](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/cpp) · Check a frame transform, integrate wheel speeds and limit PID output.
+- [Differential drive](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/drive) · Compare straight, curved and in-place motion with the exact planar solution.
+- [PID lab](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/pid) · Adjust gains and compare tracking error with overshoot on a simulated plant.
+- [Sensor data lab](https://github.com/muatazy/hitsz-robotics-ai-labs/tree/363729f51e93e32e274505b9d0a9a39c0ba6aea9/sensors) · Measure the trade-off between noise reduction and lag in Python.
 
-- [GitHub](https://github.com/muatazy)
-- [Portfolio](https://muatazy.github.io)
-- [Email](mailto:muataz7705@gmail.com)
+These are software exercises with simulated inputs. I have yet to reproduce the results independently or test hardware.
+
+## Learning roadmap
+
+1. **Now · C++ and Python.** Practice coordinate transforms, unit tests and plotting sampled data.
+2. **Next · Mobile robotics.** Predict a turning radius, simulate the path and explain the error. Compare feedback gains on the same model.
+3. **Research interests.** Explore how camera measurements and embedded control can support autonomous navigation.
+
+I organize student events and have worked with Chinese individuals and companies on coordination across languages. I speak Arabic and English and am learning Chinese.
+
+## Contact
+
+I welcome robotics software, AI and embedded systems internship opportunities, research assistant roles and international collaborations. [Find me on GitHub](https://github.com/muatazy) or [start a public technical discussion](https://github.com/muatazy/muatazy.github.io/issues) without sharing personal details.
