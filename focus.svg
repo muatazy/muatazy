@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 188" width="760" height="188" role="img" aria-labelledby="title desc">
+  <title id="title">Visual inspection with logistic regression</title>
+  <desc id="desc">Synthetic images classified correctly. Standard 400 of 400. Stress 311 of 400.</desc>
+  <rect width="760" height="188" rx="16" fill="#0b1b26"/>
+  <g font-family="Arial,sans-serif" fill="#e7f5f8" font-size="22">
+    <text x="26" y="36" font-size="16" letter-spacing="1.7" fill="#abccd4">CORRECT PREDICTIONS  /  SYNTHETIC IMAGES</text>
+    <text x="26" y="87">Standard</text><text x="26" y="144">Stress</text>
+    <g stroke-linecap="butt" stroke-width="18">
+      <path d="M153 79h400M153 136h400" stroke="#324855"/>
+      <path d="M153 79h400" stroke="#7af5d4"/>
+      <path d="M153 136h311" stroke="#ffd18c"/>
+    </g>
+    <g text-anchor="end" font-weight="bold">
+      <text x="731" y="87" fill="#7af5d4">400 / 400</text>
+      <text x="731" y="144" fill="#ffd18c">311 / 400</text>
+    </g>
+  </g>
+</svg>
